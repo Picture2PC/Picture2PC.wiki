@@ -108,6 +108,6 @@ If the creator leaves the peers that joined after the creator is treated as the 
 
 **Features**  
 * Group name and button to leave group
-* List of all peers in a room (can be collapsed)
+* List of all peers in a room (can be collapsed) _creator can kick user_
 * Input to create a new room
 * List of all rooms in the group and option to join the room
