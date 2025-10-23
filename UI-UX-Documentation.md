@@ -65,7 +65,7 @@ The messages can either be:
 **Description**  
 This screen is visible when _launching the app_ or when leaving a group  
 
-**Features:**
+**Features**
 
 * Big logo and application name
 * Input for new Group + Button to add Group
@@ -75,3 +75,8 @@ This screen is visible when _launching the app_ or when leaving a group
 
 * Reconnect Button to rejoin the last Group + Room
 * Info popup to display information why a group might not be visible 
+
+**Actions**
+Add Group -> Group Screen
+Join -> Group Screen
+Rejoin -> Camera Screen
