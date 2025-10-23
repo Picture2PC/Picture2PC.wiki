@@ -76,7 +76,7 @@ The messages can either be:
 **Description**  
 This screen is visible when _launching the app_ or when leaving a group  
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/1858ff82-4a71-4df7-bb20-63a74b558c5c" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/1858ff82-4a71-4df7-bb20-63a74b558c5c" />
 
 **Features**
 
@@ -94,3 +94,21 @@ Add Group -> Group Screen
 Join -> Group Screen
 Rejoin -> Camera Screen
 
+## Room Selection
+
+**Description**
+Used to join a room in which pictures can be shared to all other room peers  
+All rooms in a group are visible to every group peers  
+
+The creator of the room has the ability to kick other peers  
+If the creator leaves the peers that joined after the creator is treated as the creator  
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/05a6bf7b-2536-49f3-94e5-b3799dd3d84f" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/01ab0b26-7cf7-4799-b79d-826be27a9237" />
+
+**Features**
+
+* Group name and button to leave group
+* List of all peers in a room (can be collapsed)
+* Input to create a new room
+* List of all rooms in the group and option to join the room
