@@ -6,50 +6,61 @@ Here sits all the information to describe all features a shared component has.
 
 ## Component States
 
-1. Default: The ready-to-be-clicked state
-2. Hovered (Moving mouse over the button): Indicates interactivity
-3. Selected: Highlights the button's current importance or active status
-4. Disabled: Greys out the button, indicating the action cannot be taken yet
+1. `Default` The ready-to-be-clicked state
+2. `Hovered` (Moving mouse over the button): Indicates interactivity
+3. `Selected` Highlights the button's current importance or active status
+4. `Disabled` Greys out the button, indicating the action cannot be taken yet
 
 **💡 Note:** Some components have additional states  
 
+## Component Variants
+
+1. `Primary Buttons` are used to make the button visible on first glance  
+2. `Secondary Buttons` should be used to draw focus on second glance  
+
+**💡 Note:** The role of the variant might be inverted when the background color creates the need to do so  
+
 ## Buttons
 
-Buttons can be used to trigger an action
+<img height="50" alt="image" src="https://github.com/user-attachments/assets/e9d43df8-5ec8-4a24-9d18-d67c48f51957" />
+<img height="50" alt="image" src="https://github.com/user-attachments/assets/15f2374c-a332-43bf-8722-2fac1b86c573" />
+
+<img height="50" alt="image" src="https://github.com/user-attachments/assets/c5084b83-7aad-49d4-b218-21ca88cd2b6b" />
+<img height="50" alt="image" src="https://github.com/user-attachments/assets/7e238f23-262d-4993-a544-99c787554fc7" />
+
+Buttons can be used to trigger an action  
 This action can be switching to another screen, taking an image or displaying further information  
-
-**Variants**
-
-`Primary Buttons` are used to make the button visible on first glance  
-`Secondary Buttons` should be used to draw focus on second glance  
-**💡 Note:** The role of the Button might be inverted when the background color creates the need to do so  
 
 ## Switches
 
-IMAGE FOLLOWS
+<img height="50" alt="image" src="https://github.com/user-attachments/assets/1ab7cc87-dc20-4351-a2d2-69392d0da078" />
+<img height="50" alt="image" src="https://github.com/user-attachments/assets/5fac1987-7ecb-4348-a7c5-6bcc09926224" />
 
 **Toggle** a value or the visibility of a component
 
 ## Dropdown Menus
 
-IMAGE FOLLOWS
+<img width="150" alt="image" src="https://github.com/user-attachments/assets/00c76127-04da-48cf-b637-23765041f885" />
+<br>
+<img width="150" alt="image" src="https://github.com/user-attachments/assets/701685a7-8445-4e98-a316-1809bcb831dd" />
+
 
 Displays an list of options to choose from when clicking on the button
 
 ## Item Lists
 
-IMAGE FOLLOWS
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/0ce1852e-af6f-4396-9dfc-b363de4ae632" />
 
 ## Inputs
 
-IMAGE FOLLOWS
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/7a848984-e757-4a6b-a2b8-0ca85baeea0a" />
 
 Used to gather text based information from the user  
 Every `Input` should have restrictions to what text can be added  
 
 ## Message Popups
 
-IMAGE FOLLOWS
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/14780f21-7e2a-42af-af52-9ab3996b0cb4" />
 
 Used to display more detailed information / feedback like errors or hints to the user.  
 The messages can either be:
@@ -64,6 +75,8 @@ The messages can either be:
 
 **Description**  
 This screen is visible when _launching the app_ or when leaving a group  
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/1858ff82-4a71-4df7-bb20-63a74b558c5c" />
 
 **Features**
 
@@ -80,3 +93,4 @@ This screen is visible when _launching the app_ or when leaving a group
 Add Group -> Group Screen
 Join -> Group Screen
 Rejoin -> Camera Screen
+
