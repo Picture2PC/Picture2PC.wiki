@@ -1,26 +1,10 @@
- # UI/UX Documentation
-
 This is the place where you can find information on what each Page/Screen does and why this is the case.
 
-**Contents**  
-* [Shared Components](#shared-components)  
-    * [Component States](#component-states)
-    * [Buttons](#buttons)
-    * [Switches](#switches)
-    * [Dropdwon Menus](#dropdown-menus)
-    * [Item Lists](#item-lists)
-    * [Inputs](#inputs)
-    * [Message Popups](#message-popups)
-
-* [Mobile](#mobile)
-    * [Group Selection Screen (main)](#group-selection)
-
-
-## Shared Components
+# Shared Components
 
 Here sits all the information to describe all features a shared component has.  
 
-### Component States
+## Component States
 
 1. Default: The ready-to-be-clicked state
 2. Hovered (Moving mouse over the button): Indicates interactivity
@@ -29,7 +13,7 @@ Here sits all the information to describe all features a shared component has.
 
 **💡 Note:** Some components have additional states  
 
-### Buttons
+## Buttons
 
 Buttons can be used to trigger an action
 This action can be switching to another screen, taking an image or displaying further information  
@@ -40,30 +24,30 @@ This action can be switching to another screen, taking an image or displaying fu
 `Secondary Buttons` should be used to draw focus on second glance  
 **💡 Note:** The role of the Button might be inverted when the background color creates the need to do so  
 
-### Switches
+## Switches
 
 IMAGE FOLLOWS
 
 **Toggle** a value or the visibility of a component
 
-### Dropdown Menus
+## Dropdown Menus
 
 IMAGE FOLLOWS
 
 Displays an list of options to choose from when clicking on the button
 
-### Item Lists
+## Item Lists
 
 IMAGE FOLLOWS
 
-### Inputs
+## Inputs
 
 IMAGE FOLLOWS
 
 Used to gather text based information from the user  
 Every `Input` should have restrictions to what text can be added  
 
-### Message Popups
+## Message Popups
 
 IMAGE FOLLOWS
 
@@ -74,9 +58,9 @@ The messages can either be:
 
 
 
-## Mobile
+# Mobile
 
-### Group Selection
+## Group Selection
 
 **Description**  
 This screen is visible when _launching the app_ or when leaving a group  
