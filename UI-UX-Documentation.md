@@ -2,10 +2,10 @@ This is the place where you can find information on what each Page/Screen does a
 
 # Shared Components
 
-Here sits all the information to describe all features a shared component has.  
-A shared component is a UI element that is used both on the desktop and the mobile app.  
+Here sits all the information to describe all features a shared component has  
+A shared component is a UI element that is used both on the desktop and the mobile app  
 
-The shared components are located at `org.picture2pc.picture2pc.ui.components`.  
+The shared components are located at `org.picture2pc.picture2pc.ui.components`  
 
 ## Component States
 
