@@ -1,6 +1,6 @@
 This is the place where you can find information on what each Page/Screen does and why this is the case.
 
-# Shared Components
+# 🔁 Shared Components
 
 Here sits all the information to describe all features a shared component has  
 A shared component is a UI element that is used both on the desktop and the mobile app  
@@ -72,7 +72,7 @@ The messages can either be:
 
 
 
-# Mobile
+# 📱 Mobile
 
 ## Group Selection
 
@@ -114,3 +114,6 @@ If the creator leaves the peers that joined after the creator is treated as the 
 * List of all peers in a room (can be collapsed) _creator can kick peer_
 * Input to create a new room
 * List of all rooms in the group and option to join the room
+
+# 🖥️ Desktop
+⚠️ Coming soon ⚠️
