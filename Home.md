@@ -27,10 +27,10 @@ e.g. Android app -> `androidMain/kotlin/org/picture2pc/picture2pc/ui/components`
 
 ### Screen Implementation
 
-**Mobile (Android/IOS)**
+**Mobile (Android/IOS)**  
 The screen implementations should sit in the respective `ui/app/screens` directory  
 
-**Desktop**
+**Desktop**  
 There only is one screen for the desktop app that should sit in `ui/MainScreen.kt` file  
 Modals to extend the scope of the main screen sit in the `ui/modals` directory  
 
